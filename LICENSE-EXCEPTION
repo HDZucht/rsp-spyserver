@@ -1,0 +1,20 @@
+rsp_spyserver — additional permission under GNU GPL version 3 section 7
+(SPDX: LicenseRef-SDRplay-API-exception)
+
+Copyright (C) 2026 Hans-Dieter Zucht
+
+rsp_spyserver is licensed under the GNU General Public License, version 3 or
+(at your option) any later version (file LICENSE), with the following
+additional permission.
+
+If you modify this program, or any covered work, by linking or combining it
+with the SDRplay API (libsdrplay_api, published by SDRplay Ltd under its own
+licence terms), or a modified version of that library, containing parts
+covered by the terms of the SDRplay API licence, the licensors of this program
+grant you additional permission to convey the resulting work. Corresponding
+Source for a non-source form of such a combination shall include the source
+code for the parts of rsp_spyserver used as well as that of the covered work,
+but need not include the SDRplay API itself.
+
+The SDRplay API is not part of this repository and is not distributed with
+it. Install it from https://www.sdrplay.com/ under SDRplay's licence.
